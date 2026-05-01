@@ -1,0 +1,10 @@
+{
+  "name": "zalo-hermes-plugin",
+  "version": "0.2.0",
+  "description": "Zalo personal account gateway plugin for Hermes Agent",
+  "author": "DistantGuy",
+  "license": "MIT",
+  "dependencies": {
+    "zca-js": "^2.1.2"
+  }
+}

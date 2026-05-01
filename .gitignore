@@ -1,0 +1,27 @@
+# Session & credentials (stored in ~/.hermes/ outside plugin dir, but just in case)
+zalo_session.json
+*.session
+*.cookies
+
+# Node.js
+node_modules/
+package-lock.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Temp/test files
+*.tmp
+*.log
+test_*.py

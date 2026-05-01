@@ -1,0 +1,20 @@
+name: zalo-platform
+kind: platform
+version: 0.2.0
+author: DistantGuy
+description: >
+  Zalo personal account gateway plugin for Hermes Agent.
+  Connect your Zalo account — messaging, groups, calls, uploads, and more.
+
+  Features:
+  - Rich text formatting (bold, italic, underline, strike, color, font size)
+  - Send text, image, file, voice, video, GIF, sticker, link, reaction
+  - Full group management (create, kick, admin, poll, pin, link invite)
+  - Friend management (add, block, unblock, alias, online status)
+  - Voice calls (1-on-1 and group)
+  - Chunked file upload (3MB/chunk, max 9MB)
+  - Notes, reminders, polls, stickers
+  - QR code login or phone/password
+  - 53+ API methods via Node.js bridge
+
+  WARNING: Unofficial and experimental. Your account may get banned.
